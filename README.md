@@ -22,6 +22,17 @@ I have a bachelor’s degree in computer science and build web applications with
 | PHP · PDO · MariaDB | PHP · JavaScript · MariaDB |
 | [Workflow](https://github.com/alaagaidi88/tunisie-telecom-reclamations#from-report-to-resolution) · [Schema](https://github.com/alaagaidi88/tunisie-telecom-reclamations/blob/main/sql/database.sql) | [Checkout](https://github.com/alaagaidi88/drip-zone/blob/main/checkout.php) · [Shopping tests](https://github.com/alaagaidi88/drip-zone/blob/main/tests/smoke.py) |
 
+## Tech stack
+
+**Backend**  
+![Java, Spring Boot, C#, ASP.NET Core and PHP](https://skillicons.dev/icons?i=java,spring,cs,dotnet,php)
+
+**Frontend**  
+![React, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=react,js,html,css)
+
+**Data & tools**  
+![MySQL, SQLite, Git, Postman, Python and GitHub Actions](https://skillicons.dev/icons?i=mysql,sqlite,git,postman,py,githubactions)
+
 ## How I work
 
 - **Backend** — I design REST APIs, model relational data and define permissions for each user role.
