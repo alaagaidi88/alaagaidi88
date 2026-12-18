@@ -6,7 +6,7 @@ I have a bachelor’s degree in computer science and build web applications with
 
 ## Selected projects
 
-### [Glow Perfumes](https://github.com/alaagaidi88/glow-perfumes) · [Try the demo](https://alaagaidi88.github.io/glow-perfumes/)
+### [Glow Perfumes](https://github.com/alaagaidi88/glow-perfumes) · [Live Demo](https://alaagaidi88.github.io/glow-perfumes/)
 
 [![Glow Perfumes fragrance search and catalogue](https://raw.githubusercontent.com/alaagaidi88/glow-perfumes/main/docs/screenshots/storefront.png)](https://alaagaidi88.github.io/glow-perfumes/)
 
@@ -15,7 +15,7 @@ Search by scent, simulate an order and track it in the inventory dashboard. I us
 **Angular · TypeScript · RxJS · Playwright**
 
 
-| [EVENTO](https://github.com/alaagaidi88/evento) | [Héritage 216](https://github.com/alaagaidi88/heritage-216) |
+| [EVENTO](https://github.com/alaagaidi88/evento) · [Live Demo](https://alaagaidi88.github.io/evento/) | [Héritage 216](https://github.com/alaagaidi88/heritage-216) · [Live Demo](https://alaagaidi88.github.io/heritage-216/) |
 | :--- | :--- |
 | [![EVENTO — Take your seat](assets/evento.png)](https://github.com/alaagaidi88/evento) | [![Héritage 216 storefront featuring Tunisian craftsmanship](https://raw.githubusercontent.com/alaagaidi88/heritage-216/main/docs/screenshots/collection.png)](https://github.com/alaagaidi88/heritage-216) |
 | **Event booking and QR tickets** | **Tunisian craft marketplace** |
@@ -23,7 +23,7 @@ Search by scent, simulate an order and track it in the inventory dashboard. I us
 | Java · Spring Boot · React · MySQL | C# · ASP.NET Core · JavaScript · SQLite |
 | [Architecture](https://github.com/alaagaidi88/evento/blob/main/docs/ARCHITECTURE.md) · [Booking tests](https://github.com/alaagaidi88/evento/blob/main/python-client/smoke_test.py) | [Regional atlas](https://raw.githubusercontent.com/alaagaidi88/heritage-216/main/docs/screenshots/atlas.png) · [API implementation](https://github.com/alaagaidi88/heritage-216/blob/main/aspnet/Program.cs) |
 
-| [Tunisie Telecom](https://github.com/alaagaidi88/tunisie-telecom-reclamations) | [DRIP ZONE](https://github.com/alaagaidi88/drip-zone) |
+| [Tunisie Telecom](https://github.com/alaagaidi88/tunisie-telecom-reclamations) · [Live Demo](https://alaagaidi88.github.io/tunisie-telecom-reclamations/) | [DRIP ZONE](https://github.com/alaagaidi88/drip-zone) · [Live Demo](https://alaagaidi88.github.io/drip-zone/) |
 | :--- | :--- |
 | [![Tunisie Telecom — customer sign-in](assets/telecom.png)](https://github.com/alaagaidi88/tunisie-telecom-reclamations) | [![DRIP ZONE streetwear storefront](https://raw.githubusercontent.com/alaagaidi88/drip-zone/main/docs/screenshots/storefront.png)](https://github.com/alaagaidi88/drip-zone) |
 | **Technical support portal** | **Streetwear storefront** |
